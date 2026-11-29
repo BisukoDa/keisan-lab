@@ -834,5 +834,115 @@
     ],
     "status": "todo",
     "notes": "国交省・国税庁で確認。reviewYearly"
+  },
+  {
+    "locale": "en",
+    "slug": "kilometers-to-miles-converter",
+    "title": "Kilometers to Miles Converter",
+    "category": "math",
+    "priority": 1,
+    "complexity": "low",
+    "offers": [],
+    "status": "todo",
+    "notes": "1 mi = 1.609344 km exactly (NIST SP 811). Two-way converter, optional km/h to mph."
+  },
+  {
+    "locale": "en",
+    "slug": "home-affordability-calculator",
+    "title": "Home Affordability Calculator",
+    "category": "money",
+    "priority": 1,
+    "complexity": "medium",
+    "offers": [],
+    "status": "todo",
+    "notes": "28%/36% DTI rules of thumb; cite CFPB/HUD; avoid overlap with mortgage and DTI calculators; not loan advice."
+  },
+  {
+    "locale": "en",
+    "slug": "unit-price-calculator",
+    "title": "Unit Price Calculator",
+    "category": "life",
+    "priority": 2,
+    "complexity": "low",
+    "offers": [],
+    "status": "todo",
+    "notes": "Price per unit comparison of packages; cite NIST Handbook 130."
+  },
+  {
+    "locale": "en",
+    "slug": "business-days-calculator",
+    "title": "Business Days Calculator",
+    "category": "date",
+    "priority": 2,
+    "complexity": "medium",
+    "offers": [],
+    "status": "todo",
+    "notes": "Mon-Fri count, user holiday list; US federal holidays per 5 U.S.C. 6103 if included; note end-date inclusion."
+  },
+  {
+    "locale": "en",
+    "slug": "rule-of-72-calculator",
+    "title": "Rule of 72 Calculator",
+    "category": "money",
+    "priority": 2,
+    "complexity": "low",
+    "offers": [],
+    "status": "todo",
+    "notes": "72/rate vs exact ln2/ln(1+r); cite SEC Investor.gov."
+  },
+  {
+    "locale": "en",
+    "slug": "wind-chill-calculator",
+    "title": "Wind Chill Calculator",
+    "category": "life",
+    "priority": 3,
+    "complexity": "low",
+    "offers": [],
+    "status": "todo",
+    "notes": "NWS 2001 formula; valid <=50F and wind >3mph."
+  },
+  {
+    "locale": "en",
+    "slug": "heat-index-calculator",
+    "title": "Heat Index Calculator",
+    "category": "life",
+    "priority": 2,
+    "complexity": "medium",
+    "offers": [],
+    "status": "todo",
+    "notes": "NWS Rothfusz regression; valid >=80F; not medical advice."
+  },
+  {
+    "locale": "en",
+    "slug": "break-even-calculator",
+    "title": "Break-Even Calculator",
+    "category": "money",
+    "priority": 3,
+    "complexity": "low",
+    "offers": [],
+    "status": "todo",
+    "notes": "Fixed / (price - variable cost); cite SBA."
+  },
+  {
+    "locale": "en",
+    "slug": "car-lease-calculator",
+    "title": "Car Lease Calculator",
+    "category": "money",
+    "priority": 2,
+    "complexity": "medium",
+    "offers": [],
+    "status": "todo",
+    "notes": "Depreciation + rent charge; money factor = APR/2400; cite CFPB."
+  },
+  {
+    "locale": "en",
+    "slug": "student-loan-payment-calculator",
+    "title": "Student Loan Payment Calculator",
+    "category": "money",
+    "priority": 2,
+    "complexity": "high",
+    "offers": [],
+    "status": "todo",
+    "notes": "Standard 10-year plan only; cite studentaid.gov; reviewYearly."
   }
 ]
