@@ -176,7 +176,7 @@
     "priority": 2,
     "complexity": "low",
     "offers": [],
-    "status": "todo",
+    "status": "done",
     "notes": "走行距離・燃費（km/L）・単価から費用、給油量から燃費。資源エネルギー庁 石油製品価格調査"
   },
   {
