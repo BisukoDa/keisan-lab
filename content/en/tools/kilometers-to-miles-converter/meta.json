@@ -1,0 +1,38 @@
+{
+  "title": "Kilometers to Miles Converter: km to mi and Miles to km",
+  "shortTitle": "Kilometers to Miles",
+  "description": "Free kilometers to miles converter. Enter km to get miles, or miles to get km, using the exact 1.609344 factor. Works for running, driving and speed (km/h to mph).",
+  "lead": "How far is a 10K race in miles? How many kilometers is a 26.2-mile marathon? Type a distance and get the answer at once, based on the exact definition of the mile.",
+  "category": "math",
+  "keywords": [
+    "kilometers to miles",
+    "km to miles",
+    "miles to km",
+    "km to mi",
+    "km to miles converter",
+    "10k in miles",
+    "marathon in kilometers",
+    "km/h to mph"
+  ],
+  "related": [
+    "inches-to-cm",
+    "pounds-to-kg",
+    "fahrenheit-to-celsius"
+  ],
+  "sources": [
+    {
+      "title": "NIST Special Publication 811: Guide for the Use of the International System of Units (SI)",
+      "url": "https://www.nist.gov/pml/special-publication-811"
+    },
+    {
+      "title": "NIST Guide to the SI, Appendix B.8: Factors for Units Listed Alphabetically",
+      "url": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8"
+    },
+    {
+      "title": "NIST Metric (SI) Program: Unit Conversion",
+      "url": "https://www.nist.gov/pml/owm/metric-si/unit-conversion"
+    }
+  ],
+  "published": "2026-12-12",
+  "updated": "2026-12-12"
+}

@@ -843,7 +843,7 @@
     "priority": 1,
     "complexity": "low",
     "offers": [],
-    "status": "todo",
+    "status": "done",
     "notes": "1 mi = 1.609344 km exactly (NIST SP 811). Two-way converter, optional km/h to mph."
   },
   {
