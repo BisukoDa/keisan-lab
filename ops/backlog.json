@@ -752,7 +752,7 @@
     "priority": 1,
     "complexity": "high",
     "offers": [],
-    "status": "todo",
+    "status": "done",
     "notes": "賃金日額・給付率・年齢別上限。毎年8月改定。厚労省で確認。reviewYearly"
   },
   {

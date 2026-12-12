@@ -72,3 +72,4 @@
 | 2026-12-09 | skip | (新規作成なし) | Fable 審査不可（fable-reviewer・model:fable とも利用クレジット不足 429）のため着手せず | - |
 | 2026-12-11 | publish | nenpi | Fable 91 (2回目合格) | 燃費・ガソリン代計算｜走行距離から費用と燃費がわかる |
 | 2026-12-12 | publish | en/kilometers-to-miles-converter | Fable 93 (1回目合格) | Kilometers to Miles Converter |
+| 2026-12-13 | publish | shitsugyo-teate | Fable 91 (3回目合格) | 失業保険の計算｜基本手当の日額と受給総額の目安がわかる |

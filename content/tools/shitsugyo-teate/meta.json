@@ -1,0 +1,20 @@
+{
+  "title": "失業保険の計算｜基本手当の日額と受給総額の目安がわかる",
+  "shortTitle": "失業保険（基本手当）計算",
+  "description": "年齢・退職前の月収・退職理由・雇用保険の加入期間を入れると、失業保険（基本手当）の1日あたりの額と給付日数、受給総額の目安を計算。令和8年8月改定の額に対応しています。",
+  "lead": "会社をやめたら、失業保険（基本手当）は1日いくら、全部でいくらもらえる？　年齢・月収・退職の理由・加入期間を入れるだけで、基本手当日額と受給できる日数の目安がわかります。",
+  "category": "work",
+  "keywords": ["失業保険 計算", "基本手当 日額 計算", "失業手当 いくらもらえる", "失業保険 給付日数", "自己都合 会社都合 失業保険", "雇用保険 基本手当 令和8年"],
+  "offers": [],
+  "related": ["ikukyu-kyufu", "jikyu", "zangyo"],
+  "reviewYearly": true,
+  "sources": [
+    { "title": "厚生労働省「雇用保険の基本手当日額が変更になります（令和8年8月1日から）」", "url": "https://www.mhlw.go.jp/content/001726934.pdf" },
+    { "title": "ハローワークインターネットサービス「基本手当について」", "url": "https://www.hellowork.mhlw.go.jp/insurance/insurance_basicbenefit.html" },
+    { "title": "ハローワークインターネットサービス「基本手当の所定給付日数」", "url": "https://www.hellowork.mhlw.go.jp/insurance/insurance_benefitdays.html" },
+    { "title": "ハローワークインターネットサービス「特定受給資格者及び特定理由離職者の範囲の概要」", "url": "https://www.hellowork.mhlw.go.jp/insurance/insurance_range.html" },
+    { "title": "ハローワークインターネットサービス「雇用保険手続きのご案内」", "url": "https://www.hellowork.mhlw.go.jp/insurance/insurance_procedure.html" }
+  ],
+  "published": "2026-12-13",
+  "updated": "2026-12-13"
+}
