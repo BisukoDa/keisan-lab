@@ -1,0 +1,41 @@
+{
+  "title": "Home Affordability Calculator: How Much House Can I Afford?",
+  "shortTitle": "Home Affordability",
+  "description": "Free home affordability calculator: enter income, debts, down payment and rate to estimate the home price that fits the 28/36 rule, with tax and insurance included.",
+  "lead": "How much house can you afford on your income? Enter your pay, monthly debts, down payment and loan terms to see an estimated home price based on the common 28/36 rule, with property tax and insurance built in.",
+  "category": "money",
+  "keywords": [
+    "home affordability calculator",
+    "how much house can I afford",
+    "28/36 rule calculator",
+    "house affordability by income",
+    "how much mortgage can I afford",
+    "home buying budget",
+    "debt to income for mortgage"
+  ],
+  "related": [
+    "mortgage-calculator",
+    "debt-to-income-calculator",
+    "loan-calculator"
+  ],
+  "sources": [
+    {
+      "title": "Consumer Financial Protection Bureau: What is a debt-to-income ratio?",
+      "url": "https://www.consumerfinance.gov/ask-cfpb/what-is-a-debt-to-income-ratio-why-is-the-43-debt-to-income-ratio-important-en-1791/"
+    },
+    {
+      "title": "Consumer Financial Protection Bureau: What is an escrow or impound account?",
+      "url": "https://www.consumerfinance.gov/ask-cfpb/what-is-an-escrow-or-impound-account-en-140/"
+    },
+    {
+      "title": "Consumer Financial Protection Bureau: What is private mortgage insurance?",
+      "url": "https://www.consumerfinance.gov/ask-cfpb/what-is-private-mortgage-insurance-en-122/"
+    },
+    {
+      "title": "Chase: What is the 28/36 rule for home affordability?",
+      "url": "https://www.chase.com/personal/mortgage/education/buying-a-home/28-36-rule"
+    }
+  ],
+  "published": "2026-12-14",
+  "updated": "2026-12-14"
+}
