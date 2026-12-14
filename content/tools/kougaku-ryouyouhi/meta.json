@@ -1,0 +1,17 @@
+{
+  "title": "高額療養費の計算｜1か月の自己負担限度額と年間上限がわかる",
+  "shortTitle": "高額療養費の計算",
+  "description": "年齢・所得の区分・1か月の医療費を入れると、高額療養費の自己負担限度額、戻る金額、多数回該当、新しい年間上限までの目安がわかります。令和8年8月からの額に対応。",
+  "lead": "入院や手術で医療費が高くなったとき、窓口で払う額には上限があります。所得の区分と医療費を入れるだけで、1か月の自己負担限度額と、戻ってくる金額、年間の上限までの目安がわかります。",
+  "category": "money",
+  "keywords": ["高額療養費 計算", "高額療養費 自己負担限度額", "高額療養費 年間上限", "高額療養費 令和8年8月", "多数回該当 とは", "高額療養費 いくら戻る"],
+  "offers": [],
+  "related": ["iryohi-kojo", "shitsugyo-teate", "percent"],
+  "reviewYearly": true,
+  "sources": [
+    { "title": "厚生労働省「高額療養費制度の見直しについて（令和8年8月診療分から）」", "url": "https://www.mhlw.go.jp/content/001726232.pdf" },
+    { "title": "厚生労働省「高額療養費制度を利用される皆さまへ」", "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iryouhoken/juuyou/kougakuiryou/index.html" }
+  ],
+  "published": "2026-12-15",
+  "updated": "2026-12-15"
+}

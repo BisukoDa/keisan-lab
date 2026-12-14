@@ -6,7 +6,7 @@
   "category": "money",
   "keywords": ["医療費控除 計算", "医療費控除 いくら戻る", "医療費控除 10万円", "医療費控除 還付金 計算", "セルフメディケーション税制 計算", "確定申告 医療費"],
   "offers": ["accounting"],
-  "related": ["shohizei", "taishoku-zei", "fukugyo-shinkoku", "percent"],
+  "related": ["shohizei", "taishoku-zei", "fukugyo-shinkoku", "kougaku-ryouyouhi"],
   "sources": [
     { "title": "国税庁 No.1120 医療費を支払ったとき（医療費控除）", "url": "https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1120.htm" },
     { "title": "国税庁 No.1122 医療費控除の対象となる医療費", "url": "https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1122.htm" },
