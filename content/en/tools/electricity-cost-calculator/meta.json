@@ -1,0 +1,17 @@
+{
+  "title": "Electricity Cost Calculator: What Does a Device Cost to Run?",
+  "shortTitle": "Electricity Cost Calculator",
+  "description": "Free electricity cost calculator: enter a device's watts, hours of use and your price per kWh to see what it costs to run per hour, day, month and year.",
+  "lead": "How much does it cost to run a space heater, a TV or a computer? Enter the watts, the hours you use it and your price per kilowatt-hour to see the cost per hour, day, month and year.",
+  "category": "life",
+  "keywords": ["electricity cost calculator", "how much does it cost to run", "kwh cost calculator", "appliance energy cost", "watts to kwh calculator", "electricity usage calculator", "cost per kwh calculator"],
+  "related": ["salary-to-hourly-calculator", "percentage-calculator"],
+  "sources": [
+    { "title": "U.S. Energy Information Administration: Electric Power Monthly, Table 5.6.A Average Price of Electricity to Ultimate Customers", "url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a" },
+    { "title": "Virginia Cooperative Extension (Virginia Tech): Estimating Appliance and Home Electronic Energy Use", "url": "https://www.pubs.ext.vt.edu/content/dam/pubs_ext_vt_edu/2901/2901-9014/BSE-301.pdf" }
+  ],
+  "alternate": { "ja": "electricity" },
+  "published": "2026-12-16",
+  "updated": "2026-12-16",
+  "reviewYearly": true
+}

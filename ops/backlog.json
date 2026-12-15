@@ -555,7 +555,7 @@
     "priority": 2,
     "complexity": "low",
     "offers": [],
-    "status": "todo",
+    "status": "done",
     "notes": "Watts x hours x $/kWh; EIA average residential price as example only (cite EIA, date it); alternate ja electricity"
   },
   {

@@ -75,3 +75,4 @@
 | 2026-12-13 | publish | shitsugyo-teate | Fable 91 (3回目合格) | 失業保険の計算｜基本手当の日額と受給総額の目安がわかる |
 | 2026-12-14 | publish | en/home-affordability-calculator | Fable 91 (3回目合格) | Home Affordability Calculator: How Much House Can I Afford? |
 | 2026-12-15 | publish | kougaku-ryouyouhi | Fable 90 (2回目合格) | 高額療養費の計算｜1か月の自己負担限度額と年間上限がわかる |
+| 2026-12-16 | publish | en/electricity-cost-calculator | Fable 91 (1回目合格) | Electricity Cost Calculator: What Does a Device Cost to Run? |
