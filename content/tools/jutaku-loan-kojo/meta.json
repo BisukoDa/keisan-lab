@@ -1,0 +1,57 @@
+{
+  "title": "住宅ローン控除の計算｜13年間の控除額の目安がわかる",
+  "shortTitle": "住宅ローン控除計算",
+  "description": "借入金額・金利・返済期間・住宅の種類を入れると、令和8〜12年入居の住宅ローン控除（控除率0.7%）の年ごとの控除額と合計の目安がわかります。住民税から引く分も計算します。",
+  "lead": "住宅ローンを組むと、所得税や住民税がいくら戻ってくるのか知りたい人向けの計算ツールです。住宅の種類と借入条件を入れると、控除期間の年ごとの控除額と合計をその場で確認できます。",
+  "category": "money",
+  "keywords": [
+    "住宅ローン控除 計算",
+    "住宅ローン減税 シミュレーション",
+    "住宅ローン控除 令和8年",
+    "借入限度額 住宅ローン控除",
+    "住宅ローン控除 住民税",
+    "住宅ローン控除 いくら戻る"
+  ],
+  "offers": [
+    "mortgage"
+  ],
+  "related": [
+    "loan",
+    "kurisage",
+    "tsumitate",
+    "shohizei"
+  ],
+  "sources": [
+    {
+      "title": "国土交通省「住宅ローン減税」",
+      "url": "https://www.mlit.go.jp/jutakukentiku/house/jutakukentiku_house_tk2_000017.html"
+    },
+    {
+      "title": "国土交通省「新築住宅を取得する場合の住宅ローン減税」",
+      "url": "https://www.mlit.go.jp/jutakukentiku/house/jutakukentiku_house_tk4_000325.html"
+    },
+    {
+      "title": "国土交通省「既存住宅を取得する場合の住宅ローン減税」",
+      "url": "https://www.mlit.go.jp/jutakukentiku/house/jutakukentiku_house_tk4_000327.html"
+    },
+    {
+      "title": "国土交通省「買取再販住宅を取得する場合の住宅ローン減税」",
+      "url": "https://www.mlit.go.jp/jutakukentiku/house/jutakukentiku_house_tk4_000328.html"
+    },
+    {
+      "title": "財務省「住宅ローン控除の見直し（令和8年度税制改正）」",
+      "url": "https://www.mof.go.jp/tax_policy/summary/income/063a8.pdf"
+    },
+    {
+      "title": "伊豆の国市「住宅借入金等特別税額控除（住宅ローン控除）」",
+      "url": "https://www.city.izunokuni.shizuoka.jp/kazei_shimin/kurashi/zeikin/kojin/jutaku.html"
+    },
+    {
+      "title": "国税庁「No.2260 所得税の税率」",
+      "url": "https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/2260.htm"
+    }
+  ],
+  "reviewYearly": true,
+  "published": "2026-12-17",
+  "updated": "2026-12-17"
+}
