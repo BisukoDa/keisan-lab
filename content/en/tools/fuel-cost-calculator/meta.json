@@ -1,0 +1,16 @@
+{
+  "title": "Gas Cost Calculator: What Will My Trip Cost in Fuel?",
+  "shortTitle": "Gas Cost Calculator",
+  "description": "Free gas cost calculator: enter trip distance, your car's mpg and the price per gallon to see the fuel cost, gallons needed and cost per person. Metric units too.",
+  "lead": "How much will gas cost for your road trip or daily drive? Enter the distance, your car's miles per gallon and the price of fuel to see the total, the cost per mile and each person's share.",
+  "category": "life",
+  "keywords": ["gas cost calculator", "trip cost calculator", "fuel cost calculator", "how much will gas cost for a trip", "gas mileage cost calculator", "road trip gas calculator", "cost per mile calculator"],
+  "related": ["electricity-cost-calculator", "percentage-calculator"],
+  "sources": [
+    { "title": "U.S. Energy Information Administration: Gasoline and Diesel Fuel Update", "url": "https://www.eia.gov/petroleum/gasdiesel/" },
+    { "title": "U.S. Department of Energy and EPA: FuelEconomy.gov", "url": "https://www.fueleconomy.gov/" }
+  ],
+  "published": "2026-12-18",
+  "updated": "2026-12-18",
+  "reviewYearly": true
+}

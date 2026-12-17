@@ -77,3 +77,4 @@
 | 2026-12-15 | publish | kougaku-ryouyouhi | Fable 90 (2回目合格) | 高額療養費の計算｜1か月の自己負担限度額と年間上限がわかる |
 | 2026-12-16 | publish | en/electricity-cost-calculator | Fable 91 (1回目合格) | Electricity Cost Calculator: What Does a Device Cost to Run? |
 | 2026-12-17 | publish | jutaku-loan-kojo | Fable 91 (3回目合格) | 住宅ローン控除の計算｜13年間の控除額の目安がわかる |
+| 2026-12-18 | publish | en/fuel-cost-calculator | Fable 90 (1回目合格) | Gas Cost Calculator: What Will My Trip Cost in Fuel? |

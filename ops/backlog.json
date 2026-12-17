@@ -566,7 +566,7 @@
     "priority": 2,
     "complexity": "low",
     "offers": [],
-    "status": "todo",
+    "status": "done",
     "notes": "Miles / mpg x price per gallon; US gallons; also L/100km"
   },
   {
