@@ -1,0 +1,15 @@
+{
+  "title": "BMI計算｜身長と体重から肥満度と標準体重がわかる",
+  "shortTitle": "BMI・標準体重計算",
+  "description": "身長と体重を入れるだけで、BMI・日本肥満学会の判定区分・標準体重（BMI 22）・普通体重の範囲を計算。体重を何kg変えると標準かもわかります。",
+  "lead": "身長と体重から、BMI（体格指数）と標準体重をすぐに計算します。自分の体型が日本肥満学会の基準でどの区分に当たるのか、普通体重の範囲は何kgまでかを確かめられます。",
+  "category": "life",
+  "keywords": ["BMI 計算", "標準体重 計算", "適正体重 計算", "肥満度 判定", "BMI 18.5 25", "BMI 計算式"],
+  "offers": [],
+  "related": ["percent"],
+  "sources": [
+    { "title": "厚生労働省 e-ヘルスネット「肥満と健康」", "url": "https://kennet.mhlw.go.jp/information/information/food/e-02-001.html" }
+  ],
+  "published": "2026-12-19",
+  "updated": "2026-12-19"
+}

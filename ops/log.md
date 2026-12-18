@@ -78,3 +78,4 @@
 | 2026-12-16 | publish | en/electricity-cost-calculator | Fable 91 (1回目合格) | Electricity Cost Calculator: What Does a Device Cost to Run? |
 | 2026-12-17 | publish | jutaku-loan-kojo | Fable 91 (3回目合格) | 住宅ローン控除の計算｜13年間の控除額の目安がわかる |
 | 2026-12-18 | publish | en/fuel-cost-calculator | Fable 90 (1回目合格) | Gas Cost Calculator: What Will My Trip Cost in Fuel? |
+| 2026-12-19 | publish | bmi | Fable 92 (2回目合格) | BMI計算｜身長と体重から肥満度と標準体重がわかる |
