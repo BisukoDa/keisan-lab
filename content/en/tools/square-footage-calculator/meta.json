@@ -1,0 +1,15 @@
+{
+  "title": "Square Footage Calculator: Room Area in Sq Ft, Sq M and Sq Yd",
+  "shortTitle": "Square Footage Calculator",
+  "description": "Free square footage calculator. Enter length and width in feet, inches or meters for up to three rooms to get the total area in sq ft, sq m and sq yd.",
+  "lead": "How many square feet is your room, and how much flooring should you order? Enter the length and width of up to three rooms and see the total area right away.",
+  "category": "math",
+  "keywords": ["square footage calculator", "how to calculate square footage", "room square footage", "square feet calculator", "sq ft to sq m", "flooring square footage", "area of a room"],
+  "related": ["inches-to-cm"],
+  "sources": [
+    { "title": "NIST Special Publication 811: Guide for the Use of the International System of Units (SI), Appendix B (Conversion factors)", "url": "https://www.nist.gov/pml/special-publication-811" },
+    { "title": "NIST Metric (SI) Program: Unit Conversion", "url": "https://www.nist.gov/pml/owm/metric-si/unit-conversion" }
+  ],
+  "published": "2026-12-20",
+  "updated": "2026-12-20"
+}
