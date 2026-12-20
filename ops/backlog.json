@@ -196,7 +196,7 @@
     "priority": 2,
     "complexity": "low",
     "offers": [],
-    "status": "todo",
+    "status": "done",
     "notes": "時刻+時間、2つの時刻の差（日付またぎ対応）、分⇔時間の10進換算"
   },
   {
