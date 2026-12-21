@@ -20,7 +20,8 @@
   "related": [
     "compound-interest-calculator",
     "simple-interest-calculator",
-    "retirement-savings-calculator"
+    "retirement-savings-calculator",
+    "apr-to-apy-calculator"
   ],
   "sources": [
     {

@@ -1,0 +1,30 @@
+{
+  "title": "APR to APY Calculator: Convert Interest Rates Both Ways",
+  "shortTitle": "APR to APY Calculator",
+  "description": "Free APR to APY calculator: enter a rate and how often interest compounds to see the APY, or convert an APY back to APR and see one year of interest on a deposit.",
+  "lead": "A bank says 4.5% APR, but your savings grow by a bit more. Enter the rate and the compounding schedule to see the APY, or convert an APY back to its APR.",
+  "category": "money",
+  "keywords": [
+    "apr to apy calculator",
+    "apy calculator",
+    "apr vs apy",
+    "convert apr to apy",
+    "apy to apr calculator",
+    "annual percentage yield calculator",
+    "compounding frequency calculator"
+  ],
+  "offers": [],
+  "related": ["compound-interest-calculator", "savings-goal-calculator", "simple-interest-calculator"],
+  "sources": [
+    {
+      "title": "Consumer Financial Protection Bureau: Regulation DD (12 CFR 1030) Appendix A, Annual Percentage Yield Calculation",
+      "url": "https://www.consumerfinance.gov/rules-policy/regulations/1030/a/"
+    },
+    {
+      "title": "Investor.gov (U.S. SEC): Compound Interest Calculator",
+      "url": "https://www.investor.gov/financial-tools-calculators/calculators/compound-interest-calculator"
+    }
+  ],
+  "published": "2026-12-22",
+  "updated": "2026-12-22"
+}

@@ -21,7 +21,8 @@
     "loan-calculator",
     "credit-card-payoff-calculator",
     "retirement-savings-calculator",
-    "savings-goal-calculator"
+    "savings-goal-calculator",
+    "apr-to-apy-calculator"
   ],
   "sources": [
     {

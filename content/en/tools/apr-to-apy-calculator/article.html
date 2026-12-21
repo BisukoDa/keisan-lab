@@ -1,0 +1,65 @@
+<h2>What this calculator does</h2>
+<p>APR and APY are two ways to state an interest rate. APR is the annual percentage rate. For savings accounts, banks usually call this the interest rate. On this page, APR means the stated yearly rate before compounding. APY is the annual percentage yield. It is what you really earn in one year after interest has been added to the balance and has started earning interest too. This calculator converts between the two.</p>
+<p>It shows these results:</p>
+<ul>
+<li><strong>APY or APR:</strong> the rate you asked for.</li>
+<li><strong>Extra yearly yield from compounding:</strong> the gap between APY and APR.</li>
+<li><strong>Interest after 1 year:</strong> what a deposit you enter would earn in a year.</li>
+<li><strong>Balance after 1 year:</strong> the deposit plus that interest.</li>
+</ul>
+<p>A collapsible table shows the same APR under every compounding schedule, so you can see how much the schedule matters.</p>
+
+<h2>How to use it</h2>
+<ol>
+<li><strong>What do you want to find?</strong> Choose "APY from APR" if you know the stated rate. Choose "APR from APY" if you know the yield.</li>
+<li><strong>Rate you know.</strong> Type the percentage, such as 4.5.</li>
+<li><strong>Compounding.</strong> Pick how often interest is added: daily, monthly, quarterly, twice a year, once a year or continuously. Your account terms should say which one applies.</li>
+<li><strong>Deposit (optional).</strong> Enter an amount to see one year of interest. Enter 0 to skip it.</li>
+</ol>
+
+<h2>How APR and APY are calculated</h2>
+<p>Suppose interest is added <strong>m</strong> times a year. Each time, the bank adds APR &divide; m of the balance. After a full year the balance has grown by this factor:</p>
+<p class="formula">APY = (1 + APR &divide; m)<sup>m</sup> &minus; 1</p>
+<p>For example, 12% APR compounded monthly adds 1% each month. Twelve months of 1% growth is (1.01)<sup>12</sup> &minus; 1, which is 12.68%. To go the other way, the calculator solves the same formula for the APR:</p>
+<p class="formula">APR = m &times; ((1 + APY)<sup>1/m</sup> &minus; 1)</p>
+<p>With continuous compounding, the formulas use the constant e: APY = e<sup>APR</sup> &minus; 1, and APR = ln(1 + APY). Continuous compounding is the mathematical upper limit. Most accounts compound daily or monthly, so it is mainly useful as a comparison.</p>
+<p>The U.S. rules for deposit accounts, Regulation DD, define how banks must state the APY. See the CFPB page on <a href="https://www.consumerfinance.gov/rules-policy/regulations/1030/a/" rel="noopener">Appendix A, Annual Percentage Yield Calculation</a>. To watch compounding grow a balance over many years, try the SEC's <a href="https://www.investor.gov/financial-tools-calculators/calculators/compound-interest-calculator" rel="noopener">Investor.gov compound interest calculator</a> or our <a href="/en/tools/compound-interest-calculator/">compound interest calculator</a>.</p>
+
+<h2>Worked examples</h2>
+<p>These numbers come straight from the calculator.</p>
+<table>
+<thead><tr><th>APR</th><th>Compounding</th><th>APY</th><th>Interest on $10,000 in 1 year</th></tr></thead>
+<tbody>
+<tr><td>4.5%</td><td>Daily</td><td>4.6025%</td><td>$460.25</td></tr>
+<tr><td>5%</td><td>Monthly</td><td>5.1162%</td><td>$511.62</td></tr>
+<tr><td>12.7%</td><td>Quarterly</td><td>13.3177%</td><td>$1,331.77</td></tr>
+<tr><td>4.5% (found from a 4.6025% APY)</td><td>Daily</td><td>4.6025%</td><td>$460.25</td></tr>
+</tbody>
+</table>
+<p>The first row is typical for a savings account: a 4.5% APR that compounds daily is a 4.6025% APY. The same 5% APR gives different yields depending on the schedule: 5.0625% twice a year, 5.1162% monthly, 5.1267% daily and 5.1271% continuously. The more often interest is added, the higher the APY, but the gain gets smaller each step.</p>
+
+<h2>APR vs APY: which one should you compare?</h2>
+<ul>
+<li><strong>Comparing savings accounts:</strong> use APY. It already includes compounding, so two accounts can be compared fairly even when they compound differently.</li>
+<li><strong>Credit card balances:</strong> interest is usually added daily or monthly, so unpaid interest can cost more over a year than the APR alone suggests. The APR on a mortgage or other loan can also include certain fees, so converting it here gives only a rough comparison.</li>
+<li><strong>Same schedule:</strong> if two accounts compound the same way, comparing APRs gives the same ranking as comparing APYs.</li>
+</ul>
+
+<h2>Frequently asked questions</h2>
+<dl class="faq">
+<dt>Why is APY higher than APR?</dt>
+<dd>Because interest is added to your balance during the year and then earns interest itself. APR ignores that effect. APY includes it.</dd>
+<dt>When are APR and APY the same?</dt>
+<dd>When interest is added only once a year. There is no extra compounding, so the two numbers match. A rate of 0% also gives the same answer.</dd>
+<dt>Does the APY change if I deposit more?</dt>
+<dd>No. The APY is a rate, not a dollar amount. A larger deposit earns more dollars at the same rate. Some accounts pay higher rates only above a balance threshold, so check your account terms.</dd>
+<dt>Is the APY guaranteed for the whole year?</dt>
+<dd>Not usually. Many savings accounts have variable rates that the bank can change. The APY shown here assumes the rate stays fixed for one year.</dd>
+<dt>Why does my bank show a slightly different APY?</dt>
+<dd>Banks calculate the advertised APY using the Regulation DD method, which is based on the interest actually earned over the days in the period. Rounding and the exact day count can cause small differences.</dd>
+</dl>
+
+<h2>Things to keep in mind</h2>
+<div class="note">
+<p>This calculator gives estimates. It assumes a fixed rate, that you leave all interest in the account and that you make no deposits or withdrawals during the year. Fees, minimum balances, taxes and rate changes are not included. The one-year interest figure is simply your deposit times the APY. This page is for general information and is not personal financial advice.</p>
+</div>

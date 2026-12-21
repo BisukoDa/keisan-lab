@@ -577,8 +577,8 @@
     "priority": 2,
     "complexity": "low",
     "offers": [],
-    "status": "todo",
-    "notes": "Hours and minutes between two times, across midnight"
+    "status": "shelved",
+    "notes": "Hours and minutes between two times, across midnight | hours-calculator と重複のため見送り"
   },
   {
     "locale": "en",
@@ -632,7 +632,7 @@
     "priority": 2,
     "complexity": "low",
     "offers": [],
-    "status": "todo",
+    "status": "done",
     "notes": "APY = (1 + APR/m)^m - 1. Cite CFPB and 12 CFR 1030. Verify example 12.7% APR quarterly about 13.3% APY."
   },
   {
