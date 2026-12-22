@@ -82,3 +82,4 @@
 | 2026-12-20 | publish | en/square-footage-calculator | Fable 91 (2回目合格) | Square Footage Calculator: Room Area in Sq Ft, Sq M and Sq Yd |
 | 2026-12-21 | publish | jikan-keisan | Fable 90 (1回目合格) | 時間計算｜時刻の足し算・引き算と経過時間がわかる |
 | 2026-12-22 | publish | en/apr-to-apy-calculator | Fable 93 (2回目合格) | APR to APY Calculator: Convert Interest Rates Both Ways |
+| 2026-12-23 | publish | kinmu-jikan | Fable 91 (1回目合格) | 勤務時間計算｜出退勤と休憩から実働・深夜時間がわかる |

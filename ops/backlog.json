@@ -206,7 +206,7 @@
     "priority": 2,
     "complexity": "low",
     "offers": [],
-    "status": "todo",
+    "status": "done",
     "notes": "出勤・退勤・休憩から実働時間、深夜時間帯（22-5時）の内訳。労基法34条の休憩"
   },
   {
