@@ -676,7 +676,7 @@
     "priority": 2,
     "complexity": "low",
     "offers": [],
-    "status": "todo",
+    "status": "done",
     "notes": "Margin vs markup definitions; price for target margin."
   },
   {

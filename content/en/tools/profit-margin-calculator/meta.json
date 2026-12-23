@@ -1,0 +1,14 @@
+{
+  "title": "Profit Margin Calculator: Margin, Markup and Selling Price",
+  "shortTitle": "Profit Margin Calculator",
+  "description": "Free profit margin and markup calculator: enter cost and price to see margin, markup and profit, or find the selling price for a target margin or markup.",
+  "lead": "Is a 40% margin the same as a 40% markup? Not at all. Enter your cost and price, or the margin you want, and see the profit, margin and markup side by side, with the formulas behind them.",
+  "category": "money",
+  "keywords": ["profit margin calculator", "markup calculator", "margin vs markup", "gross margin calculator", "selling price calculator", "how to calculate profit margin", "markup to margin"],
+  "sources": [
+    { "title": "IRS Publication 334, Tax Guide for Small Business: Figuring Gross Profit", "url": "https://www.irs.gov/publications/p334" }
+  ],
+  "related": ["percentage-calculator", "discount-calculator", "sales-tax-calculator"],
+  "published": "2026-12-24",
+  "updated": "2026-12-24"
+}
