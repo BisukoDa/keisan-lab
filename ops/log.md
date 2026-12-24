@@ -84,3 +84,4 @@
 | 2026-12-22 | publish | en/apr-to-apy-calculator | Fable 93 (2回目合格) | APR to APY Calculator: Convert Interest Rates Both Ways |
 | 2026-12-23 | publish | kinmu-jikan | Fable 91 (1回目合格) | 勤務時間計算｜出退勤と休憩から実働・深夜時間がわかる |
 | 2026-12-24 | publish | en/profit-margin-calculator | Fable 93 (2回目合格) | Profit Margin Calculator: Margin, Markup and Selling Price |
+| 2026-12-25 | publish | hirei | Fable 90 (3回目合格) | 比の計算｜比例式の x・簡単な比・按分がわかる |
