@@ -1,0 +1,15 @@
+{
+  "title": "Fraction Calculator: Add, Subtract, Multiply & Divide Fractions",
+  "shortTitle": "Fraction Calculator",
+  "description": "Free fraction calculator: add, subtract, multiply and divide fractions and mixed numbers. See the simplest form, mixed number and decimal, plus the unsimplified answer.",
+  "lead": "What is 3/4 + 2/3? What is 1 1/2 × 2 2/3? Enter two fractions or mixed numbers, choose an operation, and get the answer in simplest form, as a mixed number and as a decimal.",
+  "category": "math",
+  "keywords": ["fraction calculator", "add fractions", "subtract fractions", "multiply fractions", "divide fractions", "mixed number calculator", "simplify fractions"],
+  "related": ["percentage-calculator", "inches-to-cm", "square-footage-calculator"],
+  "sources": [
+    { "title": "Common Core State Standards Initiative: Grade 5, Number and Operations—Fractions", "url": "https://www.thecorestandards.org/Math/Content/5/NF/" },
+    { "title": "Institute of Education Sciences (What Works Clearinghouse): Developing Effective Fractions Instruction for Kindergarten Through 8th Grade", "url": "https://ies.ed.gov/ncee/WWC/PracticeGuide/15" }
+  ],
+  "published": "2026-12-28",
+  "updated": "2026-12-28"
+}
