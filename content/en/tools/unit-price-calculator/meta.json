@@ -1,0 +1,15 @@
+{
+  "title": "Unit Price Calculator: Compare Two Packages by Price per Ounce",
+  "shortTitle": "Unit Price Calculator",
+  "description": "Free unit price calculator: enter the price and size of two packages, including multipacks, to see the price per ounce, pound or 100 g and which is the better buy.",
+  "lead": "Is the big box really cheaper than the small one? Enter the price and size of two packages to see the price per ounce (or per pound, fluid ounce, 100 g or each) and find out which one costs less for the same amount.",
+  "category": "life",
+  "keywords": ["unit price calculator", "price per ounce calculator", "price per unit calculator", "cost per ounce", "compare prices calculator", "best value calculator", "unit pricing", "price per pound"],
+  "sources": [
+    { "title": "NIST Handbook 130, Section IV.C: Uniform Unit Pricing Regulation (National Institute of Standards and Technology)", "url": "https://www.nist.gov/system/files/documents/2025/12/23/2026_HB130-IV_C_Unit-Pricing-20251215.pdf" }
+  ],
+  "related": ["discount-calculator", "percentage-calculator", "sales-tax-calculator"],
+  "alternate": { "ja": "tanka-hikaku" },
+  "published": "2026-12-30",
+  "updated": "2026-12-30"
+}
