@@ -88,3 +88,4 @@
 | 2026-12-28 | publish | en/fraction-calculator | Fable 93 (2回目合格) | Fraction Calculator: Add, Subtract, Multiply & Divide Fractions |
 | 2026-12-29 | publish | tanka-hikaku | Fable 90 (2回目合格) | 単価比較計算｜100gあたり・1個あたりでどちらが安いかわかる |
 | 2026-12-30 | publish | en/unit-price-calculator | Fable 92 (2回目合格) | Unit Price Calculator: Compare Two Packages by Price per Ounce |
+| 2026-12-31 | publish | 72-rule | Fable 90 (3回目合格) | 72の法則の計算｜お金が2倍になる年数・必要な利回りがわかる |
