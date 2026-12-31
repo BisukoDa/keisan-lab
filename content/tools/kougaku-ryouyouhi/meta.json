@@ -6,7 +6,7 @@
   "category": "money",
   "keywords": ["高額療養費 計算", "高額療養費 自己負担限度額", "高額療養費 年間上限", "高額療養費 令和8年8月", "多数回該当 とは", "高額療養費 いくら戻る"],
   "offers": [],
-  "related": ["iryohi-kojo", "shitsugyo-teate", "percent"],
+  "related": ["iryohi-kojo", "shitsugyo-teate", "percent", "jidou-teate"],
   "reviewYearly": true,
   "sources": [
     { "title": "厚生労働省「高額療養費制度の見直しについて（令和8年8月診療分から）」", "url": "https://www.mhlw.go.jp/content/001726232.pdf" },

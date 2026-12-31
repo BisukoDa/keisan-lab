@@ -1,0 +1,34 @@
+{
+  "title": "児童手当の計算｜子どもの人数と年齢から月額・年額がわかる",
+  "shortTitle": "児童手当の計算",
+  "description": "3歳未満・3歳〜高校生年代の子の人数と、高校卒業後の上の子の人数を入れると、児童手当の毎月の額・偶数月の1回分・1年間の合計の目安を計算します。",
+  "lead": "うちの子どもだと児童手当は毎月いくらもらえるの？　第3子以降は月3万円に増えると聞いたけれど、上の子は大学生でも数えるの？　人数を入れて確かめましょう。",
+  "category": "life",
+  "keywords": [
+    "児童手当 計算",
+    "児童手当 いくら",
+    "児童手当 第3子 3万円",
+    "児童手当 高校生 いつまで",
+    "児童手当 年額",
+    "児童手当 令和6年10月"
+  ],
+  "offers": [],
+  "related": ["ikukyu-kyufu", "percent", "chokin-mokuhyo"],
+  "reviewYearly": true,
+  "sources": [
+    {
+      "title": "こども家庭庁「児童手当制度のご案内」",
+      "url": "https://www.cfa.go.jp/policies/kokoseido/jidouteate/annai"
+    },
+    {
+      "title": "こども家庭庁「児童手当」",
+      "url": "https://www.cfa.go.jp/policies/kokoseido/jidouteate"
+    },
+    {
+      "title": "政府広報オンライン「もっと子育て応援！児童手当」",
+      "url": "https://www.gov-online.go.jp/tokusyu/jidoteate/"
+    }
+  ],
+  "published": "2027-01-01",
+  "updated": "2027-01-01"
+}
