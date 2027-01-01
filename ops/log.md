@@ -90,3 +90,4 @@
 | 2026-12-30 | publish | en/unit-price-calculator | Fable 92 (2回目合格) | Unit Price Calculator: Compare Two Packages by Price per Ounce |
 | 2026-12-31 | publish | 72-rule | Fable 90 (3回目合格) | 72の法則の計算｜お金が2倍になる年数・必要な利回りがわかる |
 | 2027-01-01 | publish | jidou-teate | Fable 90 (1回目合格) | 児童手当の計算｜子どもの人数と年齢から月額・年額がわかる |
+| 2027-01-02 | publish | en/rule-of-72-calculator | Fable 91 (1回目合格) | Rule of 72 Calculator: Years to Double Your Money |

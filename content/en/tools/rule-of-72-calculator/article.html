@@ -1,0 +1,64 @@
+<h2>What this calculator does</h2>
+<p>The Rule of 72 is a quick way to guess how long it takes money to double. You divide 72 by the yearly rate of return. At 9% a year, 72 ÷ 9 = 8, so the money doubles in about 8 years. The U.S. Securities and Exchange Commission's investor education site describes the rule this way and gives the same 9% example.</p>
+<p>This calculator does that math for you and also shows the exact answer, so you can see how close the shortcut is. It has two modes:</p>
+<ul>
+<li><strong>Years to double:</strong> enter a yearly rate and get the number of years, both exact and by the Rule of 72.</li>
+<li><strong>Rate needed:</strong> enter the number of years you are willing to wait and get the yearly rate you would need to double in that time.</li>
+</ul>
+<p>It also shows what a starting amount would become once it has doubled, and a small table that compares the rule with the exact answer at common rates.</p>
+
+<h2>How to use it</h2>
+<ol>
+<li><strong>Pick a mode.</strong> Choose "Years to double" if you know a rate. Choose "Rate needed" if you know how long you can wait.</li>
+<li><strong>Enter the rate or the years.</strong> Rates are in percent, so type 6 for 6%. The rate is assumed to stay the same every year.</li>
+<li><strong>Choose a currency symbol and a starting amount.</strong> This only affects the "doubled" line. The symbol is a label, and no currency is converted.</li>
+<li><strong>Read the results.</strong> The exact answer is shown first. The Rule of 72 answer and the gap between the two come next.</li>
+</ol>
+
+<h2>How the Rule of 72 works</h2>
+<p>The shortcut is simple:</p>
+<p class="formula">Years to double ≈ 72 ÷ annual rate (in %)</p>
+<p>It works backward too. To double in 12 years, you need about 72 ÷ 12 = 6% a year.</p>
+<p>The exact answer comes from compound interest. If money grows by a rate <strong>r</strong> (as a decimal) each year, it doubles when (1 + r) raised to the power of the years equals 2. Solving for the years gives:</p>
+<p class="formula">Exact years = ln(2) ÷ ln(1 + r)</p>
+<p>Here "ln" is the natural logarithm, a button on most scientific calculators. To find the rate for a chosen number of years, the calculator uses:</p>
+<p class="formula">Rate needed = 2<sup>(1 ÷ years)</sup> − 1</p>
+<p>Why 72? It is close to 100 × ln(2), which is about 69.3. The number 72 is used because it divides evenly by many common rates such as 2, 3, 4, 6, 8, 9 and 12, and because it fits well at rates near 8%. That makes mental math easy.</p>
+
+<h2>Worked examples</h2>
+<p>These numbers come straight from the calculator. The table compares the shortcut with the exact answer.</p>
+<table>
+<thead><tr><th>Annual rate</th><th>Rule of 72 (years)</th><th>Exact (years)</th></tr></thead>
+<tbody>
+<tr><td>1%</td><td>72.00</td><td>69.66</td></tr>
+<tr><td>2%</td><td>36.00</td><td>35.00</td></tr>
+<tr><td>4%</td><td>18.00</td><td>17.67</td></tr>
+<tr><td>6%</td><td>12.00</td><td>11.90</td></tr>
+<tr><td>8%</td><td>9.00</td><td>9.01</td></tr>
+<tr><td>10%</td><td>7.20</td><td>7.27</td></tr>
+<tr><td>12%</td><td>6.00</td><td>6.12</td></tr>
+</tbody>
+</table>
+<p><strong>Example 1: 6% a year.</strong> The shortcut says 72 ÷ 6 = 12 years. The exact answer is 11.90 years, so the shortcut is off by about a month. A $10,000 start would become $20,000.</p>
+<p><strong>Example 2: the rate needed for 10 years.</strong> The exact rate is about 7.177% a year. The shortcut gives 72 ÷ 10 = 7.2%. Both are close, and the shortcut is a little higher.</p>
+<p><strong>Example 3: a low rate.</strong> At 2% the exact answer is 35.00 years, and the shortcut says 36. At 1%, the exact answer is 69.66 years, while the shortcut says 72. The gap grows as the rate gets very small.</p>
+
+<h2>Frequently asked questions</h2>
+<dl class="faq">
+<dt>How accurate is the Rule of 72?</dt>
+<dd>It is a rough guide. In the table above, it is within about a tenth of a year at 6% to 10%. It is less accurate at very low or very high rates.</dd>
+<dt>Should I use 69, 70 or 72?</dt>
+<dd>Some people use 70 for low rates, and 69.3 is the mathematically closest number for smooth, continuous growth. 72 is popular because it divides evenly by many numbers. This calculator always shows the exact answer, so you do not have to choose.</dd>
+<dt>Does it work for inflation or debt?</dt>
+<dd>The same math applies to anything that grows by a steady percentage. At 3% inflation, prices double in about 24 years. Debt that grows at a steady rate and is never paid down follows the same pattern. Real prices and balances do not grow perfectly evenly.</dd>
+<dt>Does the calculator include taxes and fees?</dt>
+<dd>No. Taxes, fund costs and account fees would lower your rate of return, and doubling would take longer. Try entering a rate after fees to get a more careful estimate.</dd>
+<dt>What about monthly deposits?</dt>
+<dd>This tool looks at one lump sum that is never added to or withdrawn from. If you add money regularly, use the compound interest calculator linked below this page.</dd>
+<dt>Is the rate I enter a promise?</dt>
+<dd>No. Investment returns change from year to year and can be negative. The rate you enter is an assumption for learning, not a prediction.</dd>
+</dl>
+
+<div class="note">
+<p><strong>Important notes.</strong> This calculator is for general information and learning. It is not investment, tax or financial advice. It assumes interest compounds once a year at one constant rate, with no deposits, withdrawals, taxes, fees or inflation. Real results will differ. For decisions about your own money, check the terms of your account or talk to a licensed professional.</p>
+</div>

@@ -22,7 +22,8 @@
     "credit-card-payoff-calculator",
     "retirement-savings-calculator",
     "savings-goal-calculator",
-    "apr-to-apy-calculator"
+    "apr-to-apy-calculator",
+    "rule-of-72-calculator"
   ],
   "sources": [
     {

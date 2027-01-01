@@ -1,0 +1,24 @@
+{
+  "title": "Rule of 72 Calculator: Years to Double Your Money",
+  "shortTitle": "Rule of 72 Calculator",
+  "description": "Enter a rate of return to see how many years money takes to double. Compare the Rule of 72 with the exact answer, or find the rate needed to double in a set time.",
+  "lead": "How long will it take your money to double at 6% a year? Divide 72 by the rate for a quick estimate, or enter your numbers here to see the shortcut next to the exact answer. You can also work backward to find the rate you would need.",
+  "category": "money",
+  "keywords": [
+    "rule of 72 calculator",
+    "rule of 72",
+    "how long to double money",
+    "doubling time calculator",
+    "years to double investment",
+    "rule of 72 formula",
+    "rule of 72 accuracy"
+  ],
+  "alternate": { "ja": "72-rule" },
+  "related": ["compound-interest-calculator", "savings-goal-calculator", "apr-to-apy-calculator"],
+  "sources": [
+    { "title": "Investor.gov (U.S. SEC): What is compound interest?", "url": "https://www.investor.gov/additional-resources/information/youth/teachers-classroom-resources/what-compound-interest" },
+    { "title": "Investor.gov (U.S. SEC): Compound Interest Calculator", "url": "https://www.investor.gov/financial-tools-calculators/calculators/compound-interest-calculator" }
+  ],
+  "published": "2027-01-02",
+  "updated": "2027-01-02"
+}

@@ -21,7 +21,8 @@
     "compound-interest-calculator",
     "simple-interest-calculator",
     "retirement-savings-calculator",
-    "apr-to-apy-calculator"
+    "apr-to-apy-calculator",
+    "rule-of-72-calculator"
   ],
   "sources": [
     {
